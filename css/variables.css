@@ -1,0 +1,79 @@
+/* PALETA */
+:root {
+  --palette-mindaro: #dbfe87;
+  --palette-jasmine: #ffe381;
+  --palette-ecru: #cec288;
+  --palette-slate: #6f8695;
+  --palette-royal-blue: #1c448e;
+
+  /*  MODO CLARO */
+  --bg-page: #eef1f4;                            
+
+  /* Tres niveles de superficie según la jerarquía visual del Bento */
+  --surface-featured: var(--palette-royal-blue);  
+  --surface-slate: #c7d2d9;                       
+  --surface-sand: #f7f4e8;                        
+
+  /* Textos sobre superficies claras/pizarra */
+  --text-primary: #102244;                       
+  --text-secondary: #3b4c59;                    
+  --accent-text: var(--palette-royal-blue);       
+  --accent-soft: rgba(28, 68, 142, 0.12);
+
+  /* Textos y acentos sobre tarjeta destacada (#1c448e) */
+  --text-on-featured: #f8fafc;
+  --text-on-featured-muted: #dbe5f4;
+  --badge-featured-bg: var(--palette-mindaro);    /* #dbfe87 */
+  --badge-featured-text: var(--palette-royal-blue);
+
+  /* Bordes y Estrellas */
+  --border-subtle: rgba(111, 134, 149, 0.28);
+  --border-hover: var(--palette-royal-blue);
+  --star-active: #d99b16;                         
+  --star-active-featured: var(--palette-jasmine); 
+  --star-inactive: rgba(111, 134, 149, 0.3);
+  --star-inactive-featured: rgba(255, 255, 255, 0.25);
+
+  /* Sombras */
+  --shadow-card: 0 4px 14px rgba(28, 68, 142, 0.07);
+  --shadow-hover: 0 14px 28px rgba(28, 68, 142, 0.18);
+
+  /* Tipografía y Geometría */
+  --font-serif: 'Fraunces', Georgia, serif;
+  --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  --gap-grid: 1.15rem;
+  --radius-card: 1.35rem;
+  --radius-badge: 999px;
+  --transition-smooth: 0.32s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/*  MODO OSCURO */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg-page: #0d1524;                           
+
+    --surface-featured: var(--palette-royal-blue);/* #1c448e */
+    --surface-slate: #22303c;                    
+    --surface-sand: #2a2922;                      
+
+    --text-primary: #f1f5f9;
+    --text-secondary: var(--palette-ecru);        /* #cec288 */
+    --accent-text: var(--palette-mindaro);        /* #dbfe87 */
+    --accent-soft: rgba(219, 254, 135, 0.16);
+
+    --text-on-featured: #ffffff;
+    --text-on-featured-muted: var(--palette-jasmine);
+    --badge-featured-bg: var(--palette-mindaro);  /* #dbfe87 */
+    --badge-featured-text: #0d1524;
+
+    --border-subtle: rgba(111, 134, 149, 0.25);
+    --border-hover: var(--palette-mindaro);
+    --star-active: var(--palette-jasmine);        /* #ffe381 */
+    --star-active-featured: var(--palette-jasmine);
+    --star-inactive: rgba(206, 194, 136, 0.24);
+    --star-inactive-featured: rgba(255, 255, 255, 0.24);
+
+    --shadow-card: 0 6px 18px rgba(0, 0, 0, 0.4);
+    --shadow-hover: 0 16px 32px rgba(0, 0, 0, 0.6);
+  }
+}
